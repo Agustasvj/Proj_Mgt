@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1e3a5f">
+    <meta name="description" content="A gamified INF 410 Project Management revision course, organized by the official course outline.">
+    <title>ProjQuest — INF 410 Revision Lab</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" data-action="home" aria-label="ProjQuest home">
+          <span class="brand-mark" aria-hidden="true">PQ</span>
+          <span><strong>ProjQuest</strong><small>INF 410 · PROJECT MANAGEMENT</small></span>
+        </a>
+        <div class="nav-label">YOUR LEARNING</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-action="home"><span class="nav-icon">⌂</span>Dashboard</button>
+          <button class="nav-item" data-action="path"><span class="nav-icon">◎</span>Course path <span class="nav-count">12</span></button>
+          <button class="nav-item" data-action="review"><span class="nav-icon">✳</span>Quick review</button>
+          <button class="nav-item" data-action="sources"><span class="nav-icon">▤</span>Sources &amp; guide</button>
+        </nav>
+        <div class="sidebar-divider"></div>
+        <div class="nav-label">COURSE CHECKPOINTS</div>
+        <nav class="checkpoint-nav" aria-label="Course checkpoints">
+          <button class="checkpoint-link" data-week="4"><span class="checkpoint-dot dot-coral"></span>CAT 1 <small>Task 1: Charter &amp; WBS</small></button>
+          <button class="checkpoint-link" data-week="8"><span class="checkpoint-dot dot-gold"></span>CAT 2 <small>Task 2: Schedule &amp; CPM</small></button>
+          <button class="checkpoint-link" data-week="16"><span class="checkpoint-dot dot-green"></span>Final exam <small>Weeks 1–12</small></button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="mini-card">
+            <div class="mini-card-icon">✦</div>
+            <strong>Small steps add up.</strong>
+            <p>Finish a lesson or quiz to earn XP and build your revision streak.</p>
+          </div>
+          <div class="sidebar-foot">A study companion for INF 410<br>Project Management · 2026/27</div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">☰</button>
+          <div class="topbar-course"><span class="crumb-muted">My learning</span><span class="crumb-slash">/</span><strong id="topbarTitle">Dashboard</strong></div>
+          <div class="topbar-stats">
+            <div class="stat-pill streak-pill"><span aria-hidden="true">♨</span><span id="streakValue">0</span><span class="stat-caption">day streak</span></div>
+            <div class="stat-pill xp-pill"><span class="xp-star" aria-hidden="true">✦</span><span id="xpValue">0</span><span class="stat-caption">XP</span></div>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><span id="themeIcon" aria-hidden="true">☾</span></button>
+            <button class="avatar" aria-label="Learner profile">S</button>
+          </div>
+        </header>
+
+        <div class="view-container" id="viewContainer" tabindex="-1">
+          <section class="dashboard-view" id="dashboardView"></section>
+          <section class="detail-view hidden" id="detailView"></section>
+        </div>
+        <footer class="footer"><span>ProjQuest · INF 410 Project Management</span><span>Learn it. Plan it. Deliver it.</span></footer>
+      </main>
+    </div>
+  </body>
+</html>
